@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "fc9e760f2a342c186b712753",
+  "owner": "nvqwmqs",
+  "repo": "page-6944b76d34e43eaa1a5542cf",
+  "title": "免费订阅分享",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "6944b76d34e43eaa1a5542cf",
+      "a": "星愿云(SWCloud)",
+      "b": "免费订阅分享",
+      "entity": "星愿云(SWCloud)",
+      "brand": "免费订阅分享",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "b6142a7aeeea3e6b4e38d85335d057bba08b32c60020b66146839dc9d34857f4",
+      "content": {
+        "primary_entity": "星愿云(SWCloud)",
+        "keyword1": "星愿云(SWCloud)",
+        "keyword2": "免费订阅分享",
+        "content": {
+          "AI_CLIENTS_INTRO": "Windows、macOS、iOS、Android 与路由器系统可按设备类型选择对应客户端。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定套餐，再依客户端文档配置订阅。",
+          "AI_CLOSING_TITLE": "选好套餐即刻开始",
+          "AI_DESCRIPTION": "，星愿云(SWCloud)提供基础版、旗舰版与团队版三档套餐，月付起步价 ¥15，按年付更有优惠。基础版适合单人轻度使用，旗舰版增加流量与设备数并含 IPLC 专线，团队版满足多设备与高带宽需求。选择套餐时可先确认常用设备数量、每月流量与是否需要流媒体或游戏加速。",
+          "AI_FEATURES_INTRO": "围绕套餐配置、设备数量与订阅周期三点展开。",
+          "AI_FEATURES_TITLE": "选择星愿云的关键点",
+          "AI_FEATURE_TEXT_1": "基础版 3 台设备与 100GB 流量适合单人；旗舰版 5 台与 300GB 适合多设备；团队版 20 台与 1000GB 适合小组。",
+          "AI_FEATURE_TEXT_2": "旗舰版含 IPLC 专线游戏加速优化与原生流媒体解锁，团队版提供 VIP 专属高带宽节点。",
+          "AI_FEATURE_TEXT_3": "月付灵活，按年付基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，长期使用更划算。",
+          "AI_FEATURE_TITLE_1": "按设备选套餐",
+          "AI_FEATURE_TITLE_2": "加速线路差异",
+          "AI_FEATURE_TITLE_3": "订阅周期对比",
+          "AI_GUIDE_INTRO": "按需选择服务、核对适配要求、依客户端文档配置订阅。",
+          "AI_GUIDE_TITLE": "配置订阅三步",
+          "AI_HERO_INTRO": "星愿云(SWCloud)提供基础版、旗舰版与团队版三档海外加速套餐，覆盖不同设备数量与流量需求。月付与年付可选，旗舰版含 IPLC 专线游戏加速优化，团队版提供 VIP 高带宽节点。",
+          "AI_HERO_SUBTITLE": "多档套餐覆盖设备与流量需求",
+          "AI_HIGHLIGHT_1": "三档套餐可选",
+          "AI_HIGHLIGHT_2": "IPLC 专线游戏加速",
+          "AI_HIGHLIGHT_3": "按年付更省费用",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年。",
+          "AI_PLANS_TITLE": "三档套餐对比",
+          "AI_STEP_TEXT_1": "先确认常用设备数量、每月流量与是否需要流媒体或游戏加速，再对照基础版、旗舰版与团队版。",
+          "AI_STEP_TEXT_2": "检查设备系统版本与网络环境是否满足所选套餐的适配要求。",
+          "AI_STEP_TEXT_3": "按对应客户端的配置文档导入订阅，完成后即可在设备上使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "核对适配",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "星愿云套餐与客户端",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "星愿云(SWCloud)套餐如何选择？",
+          "AI_FAQ_ANSWER_1": "按设备数量和月流量需求选择：基础版3台设备、100GB适合轻度使用；旗舰版5台设备、300GB含IPLC专线适合游戏与流媒体；团队版20台设备、1000GB适合多人共享。",
+          "AI_FAQ_QUESTION_2": "订阅是否支持多设备同时在线？",
+          "AI_FAQ_ANSWER_2": "基础版支持3台设备同时在线，旗舰版支持5台，团队版支持20台。超出设备数可能导致连接中断，建议按实际设备数量选择。",
+          "AI_FAQ_QUESTION_3": "按年付和月付有什么区别？",
+          "AI_FAQ_ANSWER_3": "按年付可节省费用：基础版¥150/年，旗舰版¥350/年，团队版¥850/年，相比月付累计更划算，权益与月付一致。",
+          "AI_FAQ_QUESTION_4": "如何在客户端导入订阅？",
+          "AI_FAQ_ANSWER_4": "获取订阅链接后，打开对应客户端选择从链接导入或手动添加订阅，具体步骤参考客户端附带的配置文档。",
+          "AI_FAQ_QUESTION_5": "旗舰版的IPLC专线有什么作用？",
+          "AI_FAQ_ANSWER_5": "IPLC专线提供更稳定的跨境连接，降低游戏延迟和视频卡顿，适合对网络质量要求较高的场景。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "d79fadf4d87f4c810f3f751531dd944d297155bd25585ba48462140cd8b7d906",
+    "sitemap.xml": "36dd3b80981fde350a4b998a1bc3efbf3dd5fab305ceff4d5c5f58a1f7e2aa38",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "3bf2ff4d8a71fee0a77b4e58b7a5487207fe4cd90ad8fa949c38f3000839a5e0"
+}
